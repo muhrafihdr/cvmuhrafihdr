@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261208" />
 
   <!-- Aktifkan state animasi hanya bila JS tersedia (progressive enhancement) -->
   <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
@@ -278,6 +278,21 @@
               <span>Google Trends</span><span>SEO</span><span>Content Strategy</span><span>Analytics</span>
             </div>
           </article>
+
+          <article class="bento__card bento__card--wide reveal" data-delay="240">
+            <div class="bento__icon bento__icon--ai">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v2M15 3v2M9 19v2M15 19v2M3 9h2M3 15h2M19 9h2M19 15h2"/><circle cx="12" cy="12" r="2"/></svg>
+            </div>
+            <h3>Artificial Intelligence</h3>
+            <p>
+              Riset dan implementasi kecerdasan buatan — mulai dari <strong>Machine Learning</strong>,
+              <strong>Natural Language Processing</strong>, hingga <strong>Explainable AI</strong> — untuk
+              membangun model prediktif dan sistem cerdas yang transparan serta berdampak.
+            </p>
+            <div class="bento__tags">
+              <span>Explainable AI</span><span>NLP</span><span>Computer Vision</span><span>Model Deployment</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -373,7 +388,7 @@
         </header>
 
         <div class="pub__counters reveal" id="pubCounters">
-          <div class="pub__counter"><strong>3</strong><span>Jurnal Terbit</span></div>
+          <div class="pub__counter"><strong>6</strong><span>Jurnal Terbit</span></div>
           <div class="pub__counter"><strong>1</strong><span>Buku Nasional</span></div>
         </div>
 
@@ -385,6 +400,24 @@
           </article>
 
           <article class="pub reveal" data-delay="60">
+            <span class="pub__type">Jurnal Nasional</span>
+            <h3>Mapping Regional Clusters Based on Total Rescued Food in Indonesia Using K-Means Clustering</h3>
+            <p class="pub__meta">Jurnal JOISTICS · Jurnal Nasional · 2026</p>
+          </article>
+
+          <article class="pub reveal" data-delay="120">
+            <span class="pub__type">Jurnal Nasional</span>
+            <h3>Pelatihan Aplikasi Kecerdasan Buatan bagi IKM Kabupaten Demak Untuk Meningkatkan Daya Saing Produk</h3>
+            <p class="pub__meta">Jurnal DIMA · Jurnal Nasional · 2026</p>
+          </article>
+
+          <article class="pub reveal" data-delay="180">
+            <span class="pub__type">SINTA 4</span>
+            <h3>Sistem Pendukung Keputusan Pemeringkatan Pelanggan Pariwisata dengan AHP dan WSM</h3>
+            <p class="pub__meta">Jurnal POLINEMA · SINTA 4 · 2026</p>
+          </article>
+
+          <article class="pub reveal" data-delay="240">
             <span class="pub__type">SINTA 3</span>
             <h3>A Comparative Analysis of Explainable AI Techniques for Sentiment Classification</h3>
             <p class="pub__meta">Jurnal INFORM · 2025</p>
@@ -454,6 +487,26 @@
         </header>
 
         <div class="projects" id="projectList">
+          <article class="project project--wide reveal">
+            <span class="project__tag project__tag--pink">Web Development</span>
+            <h3>Pengembangan Website</h3>
+            <p class="project__desc">
+              Perancangan dan pengembangan website untuk institusi, UMKM, dan komunitas — mencakup
+              <strong>UI/UX</strong>, company profile, sistem informasi, CMS, responsive design,
+              hingga optimasi performa dan SEO.
+            </p>
+            <div class="chips">
+              <span>Bank Sampah Manyaran</span>
+              <span>Biophilefa</span>
+              <span>FAST USTEDI</span>
+              <span>Indonesia Kompeten</span>
+              <span>LSP Patra Indo</span>
+              <span>Monitoring DPA</span>
+              <span>OBK</span>
+              <span>SIMBIMA</span>
+            </div>
+          </article>
+
           <article class="project reveal">
             <span class="project__tag">Digital Marketing</span>
             <h3>Social Media Strategy &amp; Optimization</h3>
@@ -576,6 +629,7 @@
           <button class="gallery__tab is-active" data-tab="slide1" role="tab" aria-selected="true">Narasumber &amp; Tech Educator</button>
           <button class="gallery__tab" data-tab="slide2" role="tab" aria-selected="false">Social Media Specialist</button>
           <button class="gallery__tab" data-tab="slide3" role="tab" aria-selected="false">Business &amp; MSIB</button>
+          <button class="gallery__tab" data-tab="slide4" role="tab" aria-selected="false">Website Development</button>
         </div>
 
         <div class="gallery__panels" id="galleryPanels">
@@ -601,6 +655,17 @@
             <figure class="gallery__item"><img src="assets/img/g13.jpg" alt="Dokumentasi business dan MSIB 3" loading="lazy" width="720" height="480" /></figure>
             <figure class="gallery__item"><img src="assets/img/g14.jpg" alt="Dokumentasi business dan MSIB 4" loading="lazy" width="720" height="480" /></figure>
             <figure class="gallery__item"><img src="assets/img/g15.jpg" alt="Dokumentasi business dan MSIB 5" loading="lazy" width="720" height="480" /></figure>
+          </div>
+
+          <div class="gallery__panel" id="slide4" role="tabpanel" hidden>
+            <figure class="gallery__item"><img src="assets/img/web-bank-sampah-manyaran.jpg" alt="Dokumentasi website Bank Sampah Manyaran" loading="lazy" width="720" height="480" /></figure>
+            <figure class="gallery__item"><img src="assets/img/web-biophilefa.jpg" alt="Dokumentasi website Biophilefa" loading="lazy" width="720" height="480" /></figure>
+            <figure class="gallery__item"><img src="assets/img/web-fast.jpg" alt="Dokumentasi website FAST USTEDI" loading="lazy" width="720" height="480" /></figure>
+            <figure class="gallery__item"><img src="assets/img/web-indonesia-kompeten.jpg" alt="Dokumentasi website Indonesia Kompeten" loading="lazy" width="720" height="480" /></figure>
+            <figure class="gallery__item"><img src="assets/img/web-lsp-patra-indo.jpg" alt="Dokumentasi website LSP Patra Indo" loading="lazy" width="720" height="480" /></figure>
+            <figure class="gallery__item"><img src="assets/img/web-monitoring-dpa.jpg" alt="Dokumentasi website Monitoring DPA" loading="lazy" width="720" height="480" /></figure>
+            <figure class="gallery__item"><img src="assets/img/web-obk.jpg" alt="Dokumentasi website OBK" loading="lazy" width="720" height="480" /></figure>
+            <figure class="gallery__item"><img src="assets/img/web-simbima.jpg" alt="Dokumentasi website SIMBIMA" loading="lazy" width="720" height="480" /></figure>
           </div>
         </div>
       </div>
@@ -671,6 +736,6 @@
     <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Berikutnya">&#8250;</button>
   </div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261208"></script>
 </body>
 </html>

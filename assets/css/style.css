@@ -728,6 +728,8 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
 .bento__icon--violet svg { stroke: #b49bff; }
 .bento__icon--pink { background: rgba(255, 69, 200, 0.12); border: 1px solid rgba(255, 69, 200, 0.32); }
 .bento__icon--pink svg { stroke: var(--pink); }
+.bento__icon--ai { background: rgba(53, 230, 255, 0.12); border: 1px solid rgba(53, 230, 255, 0.32); }
+.bento__icon--ai svg { stroke: var(--cyan); }
 
 .bento__card h3 {
   font-family: var(--font-display);
@@ -1141,6 +1143,10 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
 .gallery__item:hover img { transform: scale(1.09); filter: saturate(1.15); }
 .gallery__item:hover::after { opacity: 1; }
 .gallery__item:nth-child(3n) { aspect-ratio: 3 / 4; }
+
+/* Website Development: screenshot landscape, kartu lebih besar */
+#slide4.gallery__panel.is-active { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+#slide4 .gallery__item { aspect-ratio: 16 / 10; }
 
 /* ---------- 17. CONTACT ---------- */
 .contact { padding-bottom: clamp(80px, 12vw, 140px); }

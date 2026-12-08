@@ -2,7 +2,7 @@
   "meta": {
     "title": "Muhammad Rafi Haidar Arsyad — Dosen Sains Data & Digital Strategist",
     "description": "Portofolio digital Muhammad Rafi Haidar Arsyad (M.Kom) — Dosen Sains Data, AI Analytics, Web Management, dan Digital Strategist untuk pendidikan dan industri.",
-    "updatedAt": "2026-01-01"
+    "updatedAt": "2026-12-08"
   },
   "profile": {
     "brand": "rafi.haidar",
@@ -73,6 +73,13 @@
         "title": "Digital Marketing & Analytics",
         "descHtml": "Keahlian strategis menggunakan instrumen pemasaran online seperti Google Trends dan Ubersuggest. Berfokus pada produksi konten kreatif, analisis tren performa, serta manajemen trafik demi memaksimalkan konversi digital.",
         "tags": ["Google Trends", "SEO", "Content Strategy", "Analytics"]
+      },
+      {
+        "icon": "ai",
+        "wide": true,
+        "title": "Artificial Intelligence",
+        "descHtml": "Riset dan implementasi kecerdasan buatan — mulai dari <strong>Machine Learning</strong>, <strong>Natural Language Processing</strong>, hingga <strong>Explainable AI</strong> — untuk membangun model prediktif dan sistem cerdas yang transparan serta berdampak.",
+        "tags": ["Explainable AI", "NLP", "Computer Vision", "Model Deployment"]
       }
     ]
   },
@@ -133,7 +140,7 @@
   "publications": {
     "headingHtml": "Penulis Buku &<br /><em>Peneliti Aktif</em>",
     "sub": "Dedikasi akademik melalui publikasi jurnal terakreditasi SINTA dan literatur digital komersial.",
-    "journalCount": "3",
+    "journalCount": "6",
     "bookCount": "1",
     "items": [
       {
@@ -141,6 +148,24 @@
         "book": true,
         "title": "Tiktok Monetization: Rahasia Cuan Melalui Tiktok Live & Affiliate Marketing",
         "meta": "Penerbit: Yayasan Drestanta Pelita Indonesia · Literatur Digital · 2025"
+      },
+      {
+        "type": "Jurnal Nasional",
+        "book": false,
+        "title": "Mapping Regional Clusters Based on Total Rescued Food in Indonesia Using K-Means Clustering",
+        "meta": "Jurnal JOISTICS · Jurnal Nasional · 2026"
+      },
+      {
+        "type": "Jurnal Nasional",
+        "book": false,
+        "title": "Pelatihan Aplikasi Kecerdasan Buatan bagi IKM Kabupaten Demak Untuk Meningkatkan Daya Saing Produk",
+        "meta": "Jurnal DIMA · Jurnal Nasional · 2026"
+      },
+      {
+        "type": "SINTA 4",
+        "book": false,
+        "title": "Sistem Pendukung Keputusan Pemeringkatan Pelanggan Pariwisata dengan AHP dan WSM",
+        "meta": "Jurnal POLINEMA · SINTA 4 · 2026"
       },
       {
         "type": "SINTA 3",
@@ -177,6 +202,27 @@
     "headingHtml": "Project & <em>Activity</em>",
     "sub": "Rangkuman implementasi strategi digital, riset kolaborasi, dan peran sebagai edukator teknologi.",
     "items": [
+      {
+        "tag": "Web Development",
+        "tagColor": "pink",
+        "wide": true,
+        "title": "Pengembangan Website",
+        "descHtml": "Perancangan dan pengembangan website untuk institusi, UMKM, dan komunitas — mencakup <strong>UI/UX</strong>, company profile, sistem informasi, CMS, responsive design, hingga optimasi performa dan SEO.",
+        "points": [],
+        "handlesLabel": "",
+        "handles": [],
+        "chips": [
+          "Bank Sampah Manyaran",
+          "Biophilefa",
+          "FAST USTEDI",
+          "Indonesia Kompeten",
+          "LSP Patra Indo",
+          "Monitoring DPA",
+          "OBK",
+          "SIMBIMA"
+        ],
+        "talk": []
+      },
       {
         "tag": "Digital Marketing",
         "tagColor": "blue",
@@ -320,6 +366,20 @@
           { "src": "assets/img/g13.jpg", "alt": "Dokumentasi business dan MSIB 3" },
           { "src": "assets/img/g14.jpg", "alt": "Dokumentasi business dan MSIB 4" },
           { "src": "assets/img/g15.jpg", "alt": "Dokumentasi business dan MSIB 5" }
+        ]
+      },
+      {
+        "id": "slide4",
+        "label": "Website Development",
+        "images": [
+          { "src": "assets/img/web-bank-sampah-manyaran.jpg", "alt": "Dokumentasi website Bank Sampah Manyaran" },
+          { "src": "assets/img/web-biophilefa.jpg", "alt": "Dokumentasi website Biophilefa" },
+          { "src": "assets/img/web-fast.jpg", "alt": "Dokumentasi website FAST USTEDI" },
+          { "src": "assets/img/web-indonesia-kompeten.jpg", "alt": "Dokumentasi website Indonesia Kompeten" },
+          { "src": "assets/img/web-lsp-patra-indo.jpg", "alt": "Dokumentasi website LSP Patra Indo" },
+          { "src": "assets/img/web-monitoring-dpa.jpg", "alt": "Dokumentasi website Monitoring DPA" },
+          { "src": "assets/img/web-obk.jpg", "alt": "Dokumentasi website OBK" },
+          { "src": "assets/img/web-simbima.jpg", "alt": "Dokumentasi website SIMBIMA" }
         ]
       }
     ]
