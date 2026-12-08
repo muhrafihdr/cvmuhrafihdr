@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="assets/css/style.css?v=20261208" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261208b" />
 
   <!-- Aktifkan state animasi hanya bila JS tersedia (progressive enhancement) -->
   <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
@@ -44,7 +44,11 @@
     "email": "mailto:muhrafihaidar27@gmail.com",
     "telephone": "+6285801242159",
     "address": { "@type": "PostalAddress", "addressLocality": "Semarang", "addressCountry": "ID" },
-    "knowsAbout": ["Data Science", "Artificial Intelligence", "Machine Learning", "Digital Marketing", "Marketplace Research", "Web Management"]
+    "knowsAbout": ["Data Science", "Artificial Intelligence", "Machine Learning", "Digital Marketing", "Marketplace Research", "Web Management"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Universitas Stikubank Semarang" },
+      { "@type": "School", "name": "SMA Negeri 16 Kota Semarang" }
+    ]
   }
   </script>
 </head>
@@ -65,6 +69,7 @@
         <a href="#about">Tentang</a>
         <a href="#expertise">Keahlian</a>
         <a href="#experience">Karir</a>
+        <a href="#education">Pendidikan</a>
         <a href="#publications">Publikasi</a>
         <a href="#certifications">Sertifikasi</a>
         <a href="#portfolio">Portofolio</a>
@@ -380,11 +385,42 @@
       </div>
     </section>
 
-    <!-- ===== PUBLICATIONS ===== -->
-    <section class="section section--alt" id="publications">
+    <!-- ===== EDUCATION ===== -->
+    <section class="section section--alt" id="education">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__tag">04 — Publikasi</span>
+          <span class="section__tag">04 — Pendidikan</span>
+          <h2 class="section__title" data-cms-html="education.headingHtml">Jejak <em>Pendidikan</em></h2>
+          <p class="section__sub" data-cms="education.sub">Latar belakang akademik dari pendidikan menengah hingga jenjang magister.</p>
+        </header>
+
+        <div class="edu" id="eduList">
+          <article class="edu__card reveal">
+            <div class="edu__top"><span class="edu__year">2025</span><span class="edu__level">S2</span></div>
+            <h3>Magister Teknologi Informasi</h3>
+            <p class="edu__org">Universitas Stikubank Semarang</p>
+          </article>
+
+          <article class="edu__card reveal" data-delay="80">
+            <div class="edu__top"><span class="edu__year">2024</span><span class="edu__level">S1</span></div>
+            <h3>Sistem Informasi</h3>
+            <p class="edu__org">Universitas Stikubank Semarang</p>
+          </article>
+
+          <article class="edu__card reveal" data-delay="160">
+            <div class="edu__top"><span class="edu__year">2020</span><span class="edu__level">SMA</span></div>
+            <h3>SMA Negeri 16 Kota Semarang</h3>
+            <p class="edu__org">Pendidikan Menengah Atas</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PUBLICATIONS ===== -->
+    <section class="section" id="publications">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__tag">05 — Publikasi</span>
           <h2 class="section__title" data-cms-html="publications.headingHtml">Penulis Buku &amp;<br /><em>Peneliti Aktif</em></h2>
           <p class="section__sub" data-cms="publications.sub">Dedikasi akademik melalui publikasi jurnal terakreditasi SINTA dan literatur digital komersial.</p>
         </header>
@@ -441,10 +477,10 @@
     </section>
 
     <!-- ===== CERTIFICATIONS ===== -->
-    <section class="section" id="certifications">
+    <section class="section section--alt" id="certifications">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__tag">05 — Sertifikasi</span>
+          <span class="section__tag">06 — Sertifikasi</span>
           <h2 class="section__title" data-cms-html="certifications.headingHtml">Professional <em>Certifications</em></h2>
           <p class="section__sub" data-cms="certifications.sub">Validasi keahlian di bidang pemasaran digital, teknologi jaringan, dan data science.</p>
         </header>
@@ -480,10 +516,10 @@
     </section>
 
     <!-- ===== PORTFOLIO ===== -->
-    <section class="section section--alt" id="portfolio">
+    <section class="section" id="portfolio">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__tag">06 — Portofolio</span>
+          <span class="section__tag">07 — Portofolio</span>
           <h2 class="section__title" data-cms-html="portfolio.headingHtml">Project &amp; <em>Activity</em></h2>
           <p class="section__sub" data-cms="portfolio.sub">Rangkuman implementasi strategi digital, riset kolaborasi, dan peran sebagai edukator teknologi.</p>
         </header>
@@ -590,10 +626,10 @@
     </section>
 
     <!-- ===== BUSINESS ===== -->
-    <section class="section" id="business">
+    <section class="section section--alt" id="business">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__tag">07 — Bisnis</span>
+          <span class="section__tag">08 — Bisnis</span>
           <h2 class="section__title" data-cms-html="business.headingHtml">Usaha yang <em>Dijalankan</em></h2>
           <p class="section__sub" data-cms="business.sub">Unit bisnis profesional dengan manajemen digital terpadu.</p>
         </header>
@@ -619,10 +655,10 @@
     </section>
 
     <!-- ===== GALLERY ===== -->
-    <section class="section section--alt" id="gallery">
+    <section class="section" id="gallery">
       <div class="container">
         <header class="section__head reveal">
-          <span class="section__tag">08 — Galeri</span>
+          <span class="section__tag">09 — Galeri</span>
           <h2 class="section__title" data-cms-html="gallery.headingHtml">Momen &amp; <em>Dokumentasi</em></h2>
           <p class="section__sub" data-cms="gallery.sub">Klik gambar untuk melihat rincian foto lebih jelas.</p>
         </header>
@@ -716,6 +752,7 @@
       <nav class="footer__links" aria-label="Navigasi footer">
         <a href="#about">Tentang</a>
         <a href="#experience">Karir</a>
+        <a href="#education">Pendidikan</a>
         <a href="#publications">Publikasi</a>
         <a href="#portfolio">Portofolio</a>
         <a href="#contact">Kontak</a>
@@ -741,6 +778,6 @@
     <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Berikutnya">&#8250;</button>
   </div>
 
-  <script src="assets/js/main.js?v=20261208"></script>
+  <script src="assets/js/main.js?v=20261208b"></script>
 </body>
 </html>

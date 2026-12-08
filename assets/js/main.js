@@ -122,6 +122,20 @@
         .join("");
     }
 
+    /* education */
+    const eduEl = $("#eduList");
+    if (eduEl && C.education) {
+      eduEl.innerHTML = (C.education.items || [])
+        .map(
+          (it, i) => `<article class="edu__card reveal" data-delay="${i * 80}">
+            <div class="edu__top"><span class="edu__year">${it.year}</span><span class="edu__level">${it.level}</span></div>
+            <h3>${it.title}</h3>
+            <p class="edu__org">${it.org}</p>
+          </article>`
+        )
+        .join("");
+    }
+
     /* publications */
     const pubCountEl = $("#pubCounters");
     if (pubCountEl && C.publications) {

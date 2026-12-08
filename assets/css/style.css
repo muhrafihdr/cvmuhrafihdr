@@ -830,6 +830,64 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
 }
 .timeline__card li strong { color: var(--txt); font-weight: 600; }
 
+/* ---------- 11b. EDUCATION ---------- */
+.edu {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.edu__card {
+  position: relative;
+  padding: clamp(24px, 3vw, 34px);
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: linear-gradient(160deg, rgba(77, 141, 255, 0.07), transparent 48%), var(--bg-3);
+  overflow: hidden;
+  transition: transform 0.45s var(--ease), border-color 0.45s;
+}
+.edu__card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: var(--grad-main);
+  opacity: 0.6;
+}
+.edu__card:hover { transform: translateY(-6px); border-color: var(--line-strong); }
+.edu__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+.edu__year {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+}
+.edu__level {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(77, 141, 255, 0.35);
+  background: rgba(77, 141, 255, 0.1);
+  color: var(--blue);
+}
+.edu__card h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.08rem, 1.8vw, 1.3rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+}
+.edu__org { color: var(--txt-dim); font-size: 0.94rem; }
+
 /* ---------- 12. PUBLICATIONS ---------- */
 .pub__counters { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 30px; }
 .pub__counter {
@@ -1386,6 +1444,7 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
   .about__card { position: static; }
 
   .bento { grid-template-columns: 1fr; }
+  .edu { grid-template-columns: 1fr; }
   .projects { grid-template-columns: 1fr; }
   .business { grid-template-columns: 1fr; }
 

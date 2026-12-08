@@ -137,6 +137,30 @@
       }
     ]
   },
+  "education": {
+    "headingHtml": "Jejak <em>Pendidikan</em>",
+    "sub": "Latar belakang akademik dari pendidikan menengah hingga jenjang magister.",
+    "items": [
+      {
+        "level": "S2",
+        "year": "2025",
+        "title": "Magister Teknologi Informasi",
+        "org": "Universitas Stikubank Semarang"
+      },
+      {
+        "level": "S1",
+        "year": "2024",
+        "title": "Sistem Informasi",
+        "org": "Universitas Stikubank Semarang"
+      },
+      {
+        "level": "SMA",
+        "year": "2020",
+        "title": "SMA Negeri 16 Kota Semarang",
+        "org": "Pendidikan Menengah Atas"
+      }
+    ]
+  },
   "publications": {
     "headingHtml": "Penulis Buku &<br /><em>Peneliti Aktif</em>",
     "sub": "Dedikasi akademik melalui publikasi jurnal terakreditasi SINTA dan literatur digital komersial.",
