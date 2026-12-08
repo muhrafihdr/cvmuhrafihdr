@@ -78,8 +78,8 @@
         "icon": "ai",
         "wide": true,
         "title": "Artificial Intelligence",
-        "descHtml": "Riset dan implementasi kecerdasan buatan — mulai dari <strong>Machine Learning</strong>, <strong>Natural Language Processing</strong>, hingga <strong>Explainable AI</strong> — untuk membangun model prediktif dan sistem cerdas yang transparan serta berdampak.",
-        "tags": ["Explainable AI", "NLP", "Computer Vision", "Model Deployment"]
+        "descHtml": "Riset dan implementasi kecerdasan buatan — mulai dari <strong>Machine Learning</strong>, <strong>Natural Language Processing</strong>, hingga <strong>Explainable AI</strong> — serta penerapan teknologi AI terbaru seperti <strong>Large Language Models (LLM)</strong>, <strong>Generative AI</strong>, dan <strong>AI Agent</strong> untuk otomasi, analisis, dan pengambilan keputusan yang transparan serta berdampak.",
+        "tags": ["Explainable AI", "NLP", "Generative AI", "Model Deployment"]
       }
     ]
   },
